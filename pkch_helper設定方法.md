@@ -72,8 +72,9 @@ OBS連携設定が有効になっていることを確認し、ポート、パ�
 ```template\battle_overlay.html```または```template\battle_overlay_side_party.html```をOBSへドラッグ&ドロップする。  
 前者は画面全体をゲーム画面とする場合のビューとなっています(バトル中のみパーティが表示される)。
 後者は枠ありのビューとなっています。お好きなほうを使ってください。
+<img width="1500" alt="image" src="https://github.com/user-attachments/assets/93a0a012-00c1-43e9-859d-a6bbfed50a2a" />
 
-<img width="1557" alt="image" src="https://github.com/user-attachments/assets/cd62f111-9eb4-4acd-a9e6-a23ac1a6c93a" />
+<img width="1500" alt="image" src="https://github.com/user-attachments/assets/cd62f111-9eb4-4acd-a9e6-a23ac1a6c93a" />
 
 
 ## 2.5 その他設定

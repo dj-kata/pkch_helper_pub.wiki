@@ -11,7 +11,10 @@
 
 ## ダメージ計算機能
 自軍については登録済みパーティの情報から正確なステータスを使用して計算可能。  
-<img width="893" height="1018" alt="image" src="https://github.com/user-attachments/assets/7290beea-bab8-47c2-b852-a0a95a092f24" />
+<img width="893" alt="image" src="https://github.com/user-attachments/assets/7290beea-bab8-47c2-b852-a0a95a092f24" />
+
+すばやさの比較も可能です。  
+<img width="883" alt="image" src="https://github.com/user-attachments/assets/9fb72529-7ace-4329-bd95-4f60d206a5e2" />
 
 
 ## 配信向けオーバーレイ

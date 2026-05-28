@@ -13,8 +13,9 @@ OBS: 32.0.1
 - 32bitOSでは動作しません。
 - 月間ノーツ数の加算機能はプレー設定(Start->E2)の「判定の数リアルタイム表示」を有効にしないと動きません。
 - INFINITAS用PCから配信用PCにキャプチャボード経由で映像を送る構成では動きません。
+
 # 1. ダウンロードとインストール
-打鍵カウンタの[最新版のzip](https://github.com/dj-kata/inf_daken_counter_obsw/releases/latest/download/inf_daken_counter.zip)をダウンロードし、好きなフォルダに解凍する。  
+pkch_helperの[最新版のzip](https://github.com/dj-kata/pkch_helper_pub/releases/latest/download/pkch_helper.zip)をダウンロードし、好きなフォルダに解凍する。  
 OneDriveで管理されているフォルダ(デスクトップ等)では同梱ファイルがロールバックされる等の問題が起きやすいため、  
 OneDriveを無効化するか、Dドライブ内などのOneDriveに干渉されないフォルダへインストールすることを推奨します。
 
@@ -31,9 +32,9 @@ OneDriveを無効化するか、Dドライブ内などのOneDriveに干渉され
 ## 2.1 OBS側の設定
 OBS側で```ツール->WebSocketサーバ設定```を開き、以下の状態にする。
 - ```WebSocketサーバーを有効する```にチェックする
-- サーバーポート番号(デフォルト:4444)、パスワードを設定する。ポート番号とパスワードは打鍵カウンタに入力するため、控えておくこと。
+- サーバーポート番号(デフォルト:4444)、パスワードを設定する。ポート番号とパスワードはpkch_helperに入力するため、控えておくこと。
 
-打鍵カウンタとの連携でしか使わないので、普段使わない長いパスワードにしておくのが良いと思います。
+pkch_helperとの連携でしか使わないので、普段使わない長いパスワードにしておくのが良いと思います。
 
 <img width="667" alt="image" src="https://github.com/user-attachments/assets/2e24b115-962b-4970-90ed-7a23cdacd468" />
 

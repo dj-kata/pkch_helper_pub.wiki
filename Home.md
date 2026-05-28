@@ -20,7 +20,7 @@
 ## 配信向けオーバーレイ
 配信で使いやすいようにオーバーレイを用意しています。  
 全画面表示向けのものは試合中のみパーティ情報が表示されるようになっています。
-<img width="1500" alt="image" src="https://github.com/user-attachments/assets/93a0a012-00c1-43e9-859d-a6bbfed50a2a" />
+<img width="1500" alt="image" src="https://github.com/user-attachments/assets/22c2f2f3-cfaa-4c7a-bd08-d06d37b959a3" />
 <img width="1500" alt="image" src="https://github.com/user-attachments/assets/cd62f111-9eb4-4acd-a9e6-a23ac1a6c93a" />
 
 

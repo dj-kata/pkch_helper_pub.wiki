@@ -69,9 +69,12 @@ OBS連携設定が有効になっていることを確認し、ポート、パ�
 <img width="962" alt="image" src="https://github.com/user-attachments/assets/9bad109d-80f4-427b-b16b-54e6576a9563" />
 
 ## 2.4 OBSオーバーレイの設定
-```template\battle_overlay.html```またはtemplate\battle_overlay_side_party.html```をOBSへドラッグ&ドロップする。  
+```template\battle_overlay.html```または```template\battle_overlay_side_party.html```をOBSへドラッグ&ドロップする。  
 前者は画面全体をゲーム画面とする場合のビューとなっています(バトル中のみパーティが表示される)。
 後者は枠ありのビューとなっています。お好きなほうを使ってください。
+
+<img width="1557" alt="image" src="https://github.com/user-attachments/assets/cd62f111-9eb4-4acd-a9e6-a23ac1a6c93a" />
+
 
 ## 2.5 その他設定
 必要に応じて設定してください。  

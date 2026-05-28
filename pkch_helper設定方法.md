@@ -6,6 +6,8 @@ CPU: Intel系(i7-12700F)
 GPU: NVIDIA系(RTX5060)
 ウイルス対策ソフト: Windows Defender
 OBS: 32.0.1
+ゲーム本体: Nintendo Switch 2
+キャプチャボード: Live Gamer EXTREME 3 GC551G2
 ```
 
 注意点
@@ -38,9 +40,8 @@ pkch_helperとの連携でしか使わないので、普段使わない長いパ
 
 <img width="667" alt="image" src="https://github.com/user-attachments/assets/2e24b115-962b-4970-90ed-7a23cdacd468" />
 
-また、INFINITASのゲーム画面をキャプチャするためのソースを用意しておく。  
-ソース一覧の下部にある+をクリックして```ゲームキャプチャ```を選択し、全てデフォルトのままOKをクリックする。  
-分かりやすいように、ソース名を変更しておくとよい。(ここではINFINITASと設定した)
+また、キャプチャボード経由でゲーム画面をキャプチャするためのソースを用意しておく。  
+ソース一覧の下部にある+をクリックして```映像キャプチャデバイス```を選択し、好きな名前をつけてOKをクリックする。(ここではhdmiinputと設定した)
 <img width="780" alt="image" src="https://github.com/user-attachments/assets/f9d1c4b0-49d6-4e18-ab52-5cb5f3237a92" />  
 <img width="630" alt="image" src="https://github.com/user-attachments/assets/50c5fa45-8011-4b98-a4e0-e46a2b7604dc" />
 

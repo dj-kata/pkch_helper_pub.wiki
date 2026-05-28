@@ -41,9 +41,9 @@ pkch_helperとの連携でしか使わないので、普段使わない長いパ
 <img width="667" alt="image" src="https://github.com/user-attachments/assets/2e24b115-962b-4970-90ed-7a23cdacd468" />
 
 また、キャプチャボード経由でゲーム画面をキャプチャするためのソースを用意しておく。  
-ソース一覧の下部にある+をクリックして```映像キャプチャデバイス```を選択し、好きな名前をつけてOKをクリックする。(ここではhdmiinputと設定した)
-<img width="780" alt="image" src="https://github.com/user-attachments/assets/f9d1c4b0-49d6-4e18-ab52-5cb5f3237a92" />  
-<img width="630" alt="image" src="https://github.com/user-attachments/assets/50c5fa45-8011-4b98-a4e0-e46a2b7604dc" />
+ソース一覧の下部にある+をクリックして```映像キャプチャデバイス```を選択し、好きな名前をつけてOKをクリックする。(ここではhdmiinputと設定した)  
+<img width="999" alt="image" src="https://github.com/user-attachments/assets/3191157b-23b9-4887-8733-eeb38142ae26" />  
+<img width="914" alt="image" src="https://github.com/user-attachments/assets/d99dc89c-9319-456a-a9fd-3562d9debd48" />
 
 ## 2.2 打鍵カウンタの設定
 inf_daken_counter内のnotes_counter.exeを起動する。

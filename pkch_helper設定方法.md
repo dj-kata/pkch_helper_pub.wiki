@@ -45,26 +45,47 @@ pkch_helperとの連携でしか使わないので、普段使わない長いパ
 <img width="999" alt="image" src="https://github.com/user-attachments/assets/3191157b-23b9-4887-8733-eeb38142ae26" />  
 <img width="914" alt="image" src="https://github.com/user-attachments/assets/d99dc89c-9319-456a-a9fd-3562d9debd48" />
 
-## 2.2 打鍵カウンタの設定
-inf_daken_counter内のnotes_counter.exeを起動する。
+## 2.2 アプリ側の初期設定設定
+pkch_helperフォルダ内のpkch_helper.exeを起動する。
 
 ファイル→OBS制御設定を開く。  
-ポート、パスワードの欄にOBS側と同じもの(2.1節)を入力する。
-<img width="1111" height="164" alt="image" src="https://github.com/user-attachments/assets/e9c73473-3437-4f23-be56-16d95ae70eee" />
+OBS連携設定が有効になっていることを確認し、ポート、パスワードの欄にOBS側と同じもの(2.1節)を入力する。  
+<img width="310" alt="image" src="https://github.com/user-attachments/assets/82e22b83-9aff-42f3-b7de-a103543e7903" />
 
-一度ダイアログ下部のOKをクリックする。  
-メイン画面のOBS接続状態が```監視対象ソース未設定```となるので、再度```ファイル->OBS制御設定```を開く。
+一度ダイアログ下部のOKをクリックする。再度```ファイル->OBS制御設定```を開く。  
+取得元シーン、取得元ソースについて、2.1で作成したキャプチャボードが選択されるように設定し、ダイアログ下部のOKをクリックする。  
+(この場合、シーン:ポケチャン対戦用、ソース:hdmiinput)  
+<img width="306" alt="image" src="https://github.com/user-attachments/assets/5506d2c9-ef56-4d2b-921b-3f05a16ce380" />
 
-```新しい制御設定を追加```のセクションにて、以下のように選択する。
-- アクションは```監視対象ソース指定```を、
-- 対象シーンはゲーム画面を置いているシーン名を選択する。(ここでは```打鍵カウンタのテスト```を選択)
-- 対象ソースはINFINITASの画面キャプチャに使うものを選択する。(ここでは```INFINITAS```を選択)
+画像保存ボタン(またはF6キー)を押して正しくキャプチャ画像が保存されていれば大丈夫です。
 
-<img width="900" alt="image" src="https://github.com/user-attachments/assets/8230b5cf-4321-40ad-a31e-ef1ed36f19a1" />  
+## 2.3 パーティ登録
+自軍については手動での登録を行う必要があります。  
+メニューバー内のパーティ登録より設定してください。
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/cd209504-8de4-4d2e-b0da-3195da37aad5" />
 
-選択できたら```設定を追加```をクリックする。  
-監視対象ソースの部分に設定したソース名が表示されることを確認し、ダイアログ下部のOKをクリックする。  
-<img width="261" alt="image" src="https://github.com/user-attachments/assets/07a9b4e8-69aa-4980-9ce8-64ae1cecb6e0" />  
+育成済みポケモンのテンプレートを保存して、そこから読み込むこともできます。  
+また、タイプ相性タブでは攻撃時・防御時の相性一覧を確認することができます。  
+<img width="962" alt="image" src="https://github.com/user-attachments/assets/9bad109d-80f4-427b-b16b-54e6576a9563" />
 
-メイン画面に接続中と表示されればOK。  
-<img width="569" height="420" alt="image" src="https://github.com/user-attachments/assets/53d2bc62-d259-41b1-9976-d0d04c750c8c" />
+## 2.4 OBSオーバーレイの設定
+```template\battle_overlay.html```またはtemplate\battle_overlay_side_party.html```をOBSへドラッグ&ドロップする。  
+前者は画面全体をゲーム画面とする場合のビューとなっています(バトル中のみパーティが表示される)。
+後者は枠ありのビューとなっています。お好きなほうを使ってください。
+
+## 2.5 その他設定
+必要に応じて設定してください。  
+<img width="513" alt="image" src="https://github.com/user-attachments/assets/e6f361b8-572c-4bc0-840a-59ec0f54723a" />  
+ログ保存機能を使う場合は各チェックボックスを有効にしてください。技OCRを有効化すると技のログをjsonファイルに出力できますが、負荷がかなり大きいので注意です。
+
+また、ゲーム画面については仮想カメラ経由での取得もできます。  
+(こちらのほうが低負荷だが、画面全体がゲーム画面となっている必要があるので注意。配信用途だと使いづらいかも。)  
+仮想カメラを利用する場合は以下のように設定してください。
+- ffmpeg.exeをダウンロードし、ffmpeg.exeのパスを指定
+- 画像取得元を仮想カメラに設定
+- OBS側で仮想カメラ開始のボタンをクリックする
+
+# 3. 基本の使い方
+(2.1~2.3の設定は完了している状態での、普段の使い方を示します。)  
+pkch_helper.exeを起動し、画面上部のコンボボックスから使いたいパーティを選択します。  
+あとはゲーム画面を取得して自動で処理されます。

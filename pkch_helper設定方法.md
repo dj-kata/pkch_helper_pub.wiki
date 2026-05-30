@@ -61,7 +61,12 @@ OBS連携設定が有効になっていることを確認し、ポート、パ�
 (この場合、シーン:ポケチャン対戦用、ソース:hdmiinput)  
 <img width="306" alt="image" src="https://github.com/user-attachments/assets/5506d2c9-ef56-4d2b-921b-3f05a16ce380" />
 
-画像保存ボタン(またはF6キー)を押して正しくキャプチャ画像が保存されていれば大丈夫です。
+画像保存ボタン(またはF6キー)を押して正しくキャプチャ画像が保存されていれば大丈夫です。  
+以下のようにポケチャンのゲーム画面のみとなっていることを確認しておいてください。
+<img width="1400" alt="20260525_011423_select" src="https://github.com/user-attachments/assets/8fdd55da-8738-4253-b03f-26189983e4bd" />
+
+例えば以下のように、F6で保存される画像にゲーム画面以外のものが含まれているとコケやすいです。  
+<img width="1400" alt="image" src="https://github.com/user-attachments/assets/4d3ec023-0486-4fdb-9607-73133c76c8a9" />
 
 ## 2.3 パーティ登録
 自軍については手動での登録を行う必要があります。  
